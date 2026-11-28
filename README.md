@@ -4,15 +4,15 @@
 
 ### **Decode Every Google One & Gemini Subscription SKU — Simulate, Audit & Verify Across iOS StoreKit 2 and Android Play Billing in One Offline Windows Workbench.**
 
-[![Download v1.0.0](https://img.shields.io/badge/Download-v1.0.0_(.exe)-1f6feb?style=for-the-badge&logo=windows)](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.0.0)
+[![Download v1.0.1](https://img.shields.io/badge/Download-v1.0.1_(.exe)-1f6feb?style=for-the-badge&logo=windows)](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.0.1)
 [![Platform](https://img.shields.io/badge/Platform-Windows_10%2F11_x64-0078D6?style=for-the-badge&logo=windows)](#download--installation)
 [![Zero Install](https://img.shields.io/badge/Runtime-Standalone_Zero_Dependencies-2ea44f?style=for-the-badge)](#download--installation)
-[![Catalog](https://img.shields.io/badge/Catalog-193_Verified_SKUs-8957e5?style=for-the-badge)](#2-empirical-sku-catalog-digest--193-cross-repository-verified-skus)
+[![Catalog](https://img.shields.io/badge/Catalog-208_Verified_SKUs-8957e5?style=for-the-badge)](#2-empirical-sku-catalog-digest--208-cross-repository-verified-skus)
 [![Bilingual](https://img.shields.io/badge/UI-English_%2F_Bahasa_Indonesia-f97316?style=for-the-badge)](#-key-capabilities-at-a-glance)
 
 **Standalone Windows `.exe` · Zero Cloud Telemetry · Zero Raw Token Leaks · 100% Bilingual (`EN` / `ID`) · Strictly Analytical & Defensive**
 
-[⬇️ Download `G-SKU-Studio.exe` (v1.0.0)](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.0.0) · [Feature Showcase](#-feature-showcase) · [Epistemic Model](#-epistemic-architecture--boundaries) · [Shadowrocket Wi-Fi Auto-Sync](#-shadowrocket-custom-rules-auto-sync) · [SHA-256 Checksum](#-verify-binary-integrity)
+[⬇️ Download `G-SKU-Studio.exe` (v1.0.1)](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.0.1) · [Feature Showcase](#-feature-showcase) · [Epistemic Model](#-epistemic-architecture--boundaries) · [Shadowrocket Wi-Fi Auto-Sync](#-shadowrocket-custom-rules-auto-sync) · [SHA-256 Checksum](#-verify-binary-integrity)
 
 </div>
 
@@ -36,7 +36,7 @@ Google One and Google Gemini subscription ecosystems operate across two strictly
 
 **System Requirements:** Windows 10 / Windows 11 (64-bit). No Python or external runtime required.
 
-1. Download **`G-SKU-Studio.exe`** from [**GitHub Releases → `v1.0.0`**](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.0.0).
+1. Download **`G-SKU-Studio.exe`** from [**GitHub Releases → `v1.0.1`**](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.0.1).
 2. Double-click **`G-SKU-Studio.exe`** to launch G-SKU Studio immediately.
 3. Switch between **English (`EN`)** and **Bahasa Indonesia (`ID`)** anytime from the top bar, or toggle **Dark / Light / System** mode from the sidebar.
 
@@ -44,7 +44,8 @@ Google One and Google Gemini subscription ecosystems operate across two strictly
 
 | Release | File | Size | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| **`v1.0.0`** | [`G-SKU-Studio.exe`](https://github.com/muhammadalwansyah/gsku_studio/releases/download/v1.0.0/G-SKU-Studio.exe) | `18.10 MB` (`18,974,079` bytes) | `D1D1207AD041B6E6A051B2FCEFABD3891C4D38A24339F63FA79FD713F015922D` |
+| **`v1.0.1`** *(Latest)* | [`G-SKU-Studio.exe`](https://github.com/muhammadalwansyah/gsku_studio/releases/download/v1.0.1/G-SKU-Studio.exe) | `18.10 MB` (`18,974,629` bytes) | `A540B5EDB63986E580C421C77BFA093CD0AEFBD4B70DEC2727F92D6C6761BB36` |
+| `v1.0.0` | [`G-SKU-Studio.exe`](https://github.com/muhammadalwansyah/gsku_studio/releases/download/v1.0.0/G-SKU-Studio.exe) | `18.10 MB` (`18,974,079` bytes) | `D1D1207AD041B6E6A051B2FCEFABD3891C4D38A24339F63FA79FD713F015922D` |
 
 Verify locally with PowerShell:
 
@@ -62,7 +63,7 @@ Get-FileHash .\G-SKU-Studio.exe -Algorithm SHA256
 | Module | What It Does | Highlights |
 | :--- | :--- | :--- |
 | **⚡ Auto Interactive Mode** | Step-by-step copilot across 5 end-to-end engineering missions | Smart Input Auto-Detector (paste any SKU, JSON log, `.sgmodule`, `.js`/`.py`, or ISO-8601 duration) + cross-tab Copilot Bar |
-| **📚 Empirical SKU Catalog** | Search, filter, sort & export **193 sanitized SKUs** (`44 iOS` / `149 Play`) | Synchronized across 3 upstream catalogs (`v7.13.0` / `v8.0.0` / `v9.6.0`), sort by **Highest Discount** or **Lowest/Highest Price**, CSV & JSON export |
+| **📚 Empirical SKU Catalog** | Search, filter, sort & export **208 sanitized SKUs** (`53 iOS` / `155 Play`) | Synchronized across 4 upstream/atlas sources (`Verified 2026-11-28`), tracks `Reported Failing` status, sort by **Highest Discount** or **Lowest/Highest Price**, CSV & JSON export |
 | **🔀 Shadowrocket Simulator** | Deterministic offline rewrite engine mirroring `g1-acq.js` precedence | `exact` > longest `prefix` > single-pass non-cascading, `WIZ_global_data` escaped JSON, `/plans` vs `batchexecute`, **1-Click Wi-Fi Sync & `g1-rules-sync.js`** |
 | **🧬 SKU Grammar & Taxonomy** | Strict regex, length boundary & 2026 codename drift analyzer | Enforces 160-char suffix & 178-char form limits, detects inverted `_ip_*` / `_eft` promo phases, decodes Play ISO-8601 periods (`P13W1D`, `P26W2D`) |
 | **💳 Play Billing Lifecycle** | Subscription replacement & proration calculator (`PBL 5.2.1` → `8.1+`) | All 6 official Google Play `ReplacementMode` behaviors + live Java/Kotlin `SubscriptionProductReplacementParams` code generator |
@@ -81,8 +82,8 @@ Drop a raw SKU string, a `g1-sku-report.json` export, an ISO-8601 billing durati
 
 ---
 
-### 2. Empirical SKU Catalog Digest — 193 Cross-Repository Verified SKUs
-Filter across **Platform** (`iOS StoreKit 2` vs `Android Play Billing`), **Validity** (`1M`, `3M`, `6M`, `1Y`, `15–18M`, `Multi-Phase`), **Promotional Tier** (`75%–99% Off`, `$0 Introductory`), **Namespace**, **Status**, and **Source Repository**. Sort directly by **Discount (High → Low)** or **Price (Low → High)** and jump straight into Grammar Analysis, the Shadowrocket Simulator, or Auto Deep-Check.
+### 2. Empirical SKU Catalog Digest — 208 Cross-Repository Verified SKUs
+Filter across **Platform** (`iOS StoreKit 2` vs `Android Play Billing`), **Validity** (`1M`, `3M`, `6M`, `1Y`, `15–18M`, `Multi-Phase`), **Promotional Tier** (`75%–99% Off`, `$0 Introductory`), **Namespace**, **Status** (including live **`Reported Failing`** alerts), and **Source Repository**. Sort directly by **Discount (High → Low)** or **Price (Low → High)** and jump straight into Grammar Analysis, the Shadowrocket Simulator, or Auto Deep-Check.
 
 ![Empirical SKU Catalog Digest](./docs/screenshots/02-empirical-sku-catalog.png)
 
@@ -148,7 +149,7 @@ flowchart LR
 ```
 
 1. **Local HTTP Substitution ≠ StoreKit Acceptance:** A Shadowrocket rewrite hit (`hitCount > 0`) proves only that local text substitution occurred in an HTTP response from `one.google.com`. It never proves Apple StoreKit recognizes the product ID, offers a discount, or authorizes a transaction.
-2. **Catalog Presence ≠ Account Eligibility:** A SKU marked `Active` in the empirical catalog reflects historical observation (`Verified 2026-11-27`) and never guarantees live availability for a given storefront, region, or Google account.
+2. **Catalog Presence ≠ Account Eligibility:** A SKU marked `Active` or `Catalog Verified` in the empirical catalog reflects historical observation (`Verified 2026-11-28`) and never guarantees live availability for a given storefront, region, or Google account.
 3. **Strict Storefront Isolation:** iOS StoreKit 2 identifiers (`g1.ios.*`, `com.google.gemini.*`) and Android Play Billing identifiers (`g1.*`, `com.google.one.*`) are validated independently and never cross-mapped.
 
 ---
