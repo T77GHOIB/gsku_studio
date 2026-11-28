@@ -1,0 +1,8 @@
+# Local build binaries (published via GitHub Releases, not tracked in git)
+dist/
+*.exe
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
