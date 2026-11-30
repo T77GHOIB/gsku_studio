@@ -1,6 +1,8 @@
 # Local build binaries (published via GitHub Releases, not tracked in git)
 dist/
 *.exe
+*.zip
+G-SKU-Studio/
 
 # OS & IDE metadata
 .DS_Store

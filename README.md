@@ -4,15 +4,16 @@
 
 ### **Decode Every Google One & Gemini Subscription SKU — Simulate, Audit & Verify Across iOS StoreKit 2 and Android Play Billing in One Offline Windows Workbench.**
 
-[![Download v1.0.1](https://img.shields.io/badge/Download-v1.0.1_(.exe)-1f6feb?style=for-the-badge&logo=windows)](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.0.1)
+[![Download v1.1.0](https://img.shields.io/badge/Download-v1.1.0_(Portable_ZIP)-1f6feb?style=for-the-badge&logo=windows)](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.1.0)
+[![VirusTotal 0/68](https://img.shields.io/badge/VirusTotal-0_%2F_68_Clean-2ea44f?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/5b91f77bfd7d450e0ffb51a286b93c4ddbc548d633ea1c094b38b907fe56214e)
 [![Platform](https://img.shields.io/badge/Platform-Windows_10%2F11_x64-0078D6?style=for-the-badge&logo=windows)](#download--installation)
 [![Zero Install](https://img.shields.io/badge/Runtime-Standalone_Zero_Dependencies-2ea44f?style=for-the-badge)](#download--installation)
 [![Catalog](https://img.shields.io/badge/Catalog-208_Verified_SKUs-8957e5?style=for-the-badge)](#2-empirical-sku-catalog-digest--208-cross-repository-verified-skus)
 [![Bilingual](https://img.shields.io/badge/UI-English_%2F_Bahasa_Indonesia-f97316?style=for-the-badge)](#-key-capabilities-at-a-glance)
 
-**Standalone Windows `.exe` · Zero Cloud Telemetry · Zero Raw Token Leaks · 100% Bilingual (`EN` / `ID`) · Strictly Analytical & Defensive**
+**Native Windows Nuitka `--standalone` Portable ZIP (`0 / 68` VirusTotal Clean) · 100% Offline Anti-Takedown `.sgmodule` Engine · Zero Cloud Telemetry · Zero Raw Token Leaks · 100% Bilingual (`EN` / `ID`)**
 
-[⬇️ Download `G-SKU-Studio.exe` (v1.0.1)](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.0.1) · [Feature Showcase](#-feature-showcase) · [Epistemic Model](#-epistemic-architecture--boundaries) · [Shadowrocket Wi-Fi Auto-Sync](#-shadowrocket-custom-rules-auto-sync) · [SHA-256 Checksum](#-verify-binary-integrity)
+[⬇️ Download `G-SKU-Studio_Portable_x64.zip` (v1.1.0)](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.1.0) · [Feature Showcase](#-feature-showcase) · [Epistemic Model](#-epistemic-architecture--boundaries) · [Offline Shadowrocket Engine](#-shadowrocket-offline-bundle--zero-github-wi-fi-sync) · [SHA-256 & VirusTotal](#-verify-binary-integrity)
 
 </div>
 
@@ -22,13 +23,14 @@
 
 Google One and Google Gemini subscription ecosystems operate across two strictly separated storefronts: **iOS StoreKit 2** (`g1.ios.*`, `com.google.gemini.*`) and **Android Google Play Billing Library** (`g1.*`, `com.google.one.*`). Each platform uses different identifier grammars, promotional phase rules, replacement policies, and diagnostic telemetry formats.
 
-**G-SKU Studio** brings every diagnostic, simulation, and auditing workflow into a single **portable, offline-first Windows desktop executable** — no Python installation, no terminal setup, and zero cloud tracking:
+**G-SKU Studio** brings every diagnostic, simulation, and auditing workflow into a single **portable, offline-first Windows desktop application** — compiled natively with MSVC/Nuitka (`0 / 68` VirusTotal Clean), with zero Python installation, zero external GitHub runtime dependencies, and zero cloud tracking:
 
+- **100% Offline & Anti-Takedown Shadowrocket Generator:** Bundles hardened, POST-only CSRF-protected `g1-acq.js` and `g1-sku-report.js` directly inside G-SKU Studio so generated `.sgmodule` profiles operate completely offline (`script-path=g1-acq.js`) or over **Zero-GitHub LAN Wi-Fi Sync** — never breaking if upstream GitHub repositories go down (while keeping optional custom/legacy remote URL modes available).
 - **Eliminate Codename Drift Traps:** Automatically catches 2026 naming shifts (`2tb.ai` → **5 TB** Google AI Pro, `helium` → **400 GB** AI Plus) instead of misreading raw product strings.
 - **Enforce Storefront Isolation:** Prevents mixing Android Play Billing identifiers into iOS Shadowrocket local payload rules (or vice versa).
 - **Recover Masked iOS Hits:** Detects `WEB_OVERWROTE_IOS_HIT` inside `g1-sku-report.json` when a later browser visit overwrites Shadowrocket's single-slot `test` summary, recovering real iOS WebView hits from `debugLogs`.
-- **Sync Custom Shadowrocket Rules in 1 Click:** Generates dynamic `.sgmodule` manifests, transparent `g1-rules-sync.js` `$persistentStore` sync hooks, 3-file Sync Bundles, and an on-demand **LAN Wi-Fi Sync Server**.
-- **Catch Security & Compatibility Regressions Instantly:** Audits local `.js`, `.sgmodule`, `.py`, and `requirements.txt` files for `GET`-based CSRF mutations, floating branch pins, HTML `maxlength=175` truncation (breaking valid 178-char `com.google.gemini.*` SKUs), untrusted Base64 DEX loaders, and Frida 17 ABI drift.
+- **Sync Custom Shadowrocket Rules in 1 Click:** Exports a self-contained **6-file Offline Bundle** or serves live `.sgmodule` + `g1-acq.js` + `g1-sku-report.js` + `g1-rules-sync.js` via the on-demand **LAN Wi-Fi Sync Server**.
+- **Catch Security & Compatibility Regressions Instantly:** Audits local `.js`, `.sgmodule`, `.py`, and `requirements.txt` files for `GET`-based CSRF mutations, floating branch pins, unavailable upstream URL dependencies (`EXT-DEP`), HTML `maxlength=175` truncation, untrusted Base64 DEX loaders, and Frida 17 ABI drift.
 
 ---
 
@@ -36,25 +38,27 @@ Google One and Google Gemini subscription ecosystems operate across two strictly
 
 **System Requirements:** Windows 10 / Windows 11 (64-bit). No Python or external runtime required.
 
-1. Download **`G-SKU-Studio.exe`** from [**GitHub Releases → `v1.0.1`**](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.0.1).
-2. Double-click **`G-SKU-Studio.exe`** to launch G-SKU Studio immediately.
+1. Download **`G-SKU-Studio_Portable_x64.zip`** from [**GitHub Releases → `v1.1.0`**](https://github.com/muhammadalwansyah/gsku_studio/releases/tag/v1.1.0).
+2. Extract the archive (contains a single `G-SKU-Studio\` folder) and double-click **`G-SKU-Studio\G-SKU-Studio.exe`** to launch G-SKU Studio immediately.
 3. Switch between **English (`EN`)** and **Bahasa Indonesia (`ID`)** anytime from the top bar, or toggle **Dark / Light / System** mode from the sidebar.
 
 ### 🔒 Verify Binary Integrity
 
-| Release | File | Size | SHA-256 |
-| :--- | :--- | :--- | :--- |
-| **`v1.0.1`** *(Latest)* | [`G-SKU-Studio.exe`](https://github.com/muhammadalwansyah/gsku_studio/releases/download/v1.0.1/G-SKU-Studio.exe) | `18.10 MB` (`18,974,629` bytes) | `A540B5EDB63986E580C421C77BFA093CD0AEFBD4B70DEC2727F92D6C6761BB36` |
-| `v1.0.0` | [`G-SKU-Studio.exe`](https://github.com/muhammadalwansyah/gsku_studio/releases/download/v1.0.0/G-SKU-Studio.exe) | `18.10 MB` (`18,974,079` bytes) | `D1D1207AD041B6E6A051B2FCEFABD3891C4D38A24339F63FA79FD713F015922D` |
+| Release | File | Size | SHA-256 | VirusTotal |
+| :--- | :--- | :--- | :--- | :--- |
+| **`v1.1.0`** *(Latest)* | [`G-SKU-Studio_Portable_x64.zip`](https://github.com/muhammadalwansyah/gsku_studio/releases/download/v1.1.0/G-SKU-Studio_Portable_x64.zip) | `20,465,007` bytes (`19.52 MB`) | `BEA6DC6FFE3C7FD9E53C836EE24EF45C696A93A89504F0CA2413DE330BD79DDC` | — |
+| **`v1.1.0`** *(Inner EXE)* | `G-SKU-Studio\G-SKU-Studio.exe` | `16,971,776` bytes (`16.19 MB`) | `5B91F77BFD7D450E0FFB51A286B93C4DDBC548D633EA1C094B38B907FE56214E` | [`0 / 68` Clean](https://www.virustotal.com/gui/file/5b91f77bfd7d450e0ffb51a286b93c4ddbc548d633ea1c094b38b907fe56214e) |
+| `v1.0.0` | [`G-SKU-Studio.exe`](https://github.com/muhammadalwansyah/gsku_studio/releases/download/v1.0.0/G-SKU-Studio.exe) | `18,974,079` bytes (`18.10 MB`) | `D1D1207AD041B6E6A051B2FCEFABD3891C4D38A24339F63FA79FD713F015922D` | — |
 
 Verify locally with PowerShell:
 
 ```powershell
-Get-FileHash .\G-SKU-Studio.exe -Algorithm SHA256
+Get-FileHash .\G-SKU-Studio_Portable_x64.zip -Algorithm SHA256
+Get-FileHash .\G-SKU-Studio\G-SKU-Studio.exe -Algorithm SHA256
 ```
 
 > [!NOTE]
-> Because `G-SKU-Studio.exe` is an unsigned standalone Windows binary, Windows Defender SmartScreen may display an initial warning on first launch. Always verify the SHA-256 hash above before running.
+> `v1.1.0` uses a native MSVC **Nuitka `--standalone`** Portable ZIP distribution (`0 / 68` detections on VirusTotal) rather than a self-extracting `--onefile` wrapper. Always verify the SHA-256 hash above before running.
 
 ---
 
@@ -64,7 +68,7 @@ Get-FileHash .\G-SKU-Studio.exe -Algorithm SHA256
 | :--- | :--- | :--- |
 | **⚡ Auto Interactive Mode** | Step-by-step copilot across 5 end-to-end engineering missions | Smart Input Auto-Detector (paste any SKU, JSON log, `.sgmodule`, `.js`/`.py`, or ISO-8601 duration) + cross-tab Copilot Bar |
 | **📚 Empirical SKU Catalog** | Search, filter, sort & export **208 sanitized SKUs** (`53 iOS` / `155 Play`) | Synchronized across 4 upstream/atlas sources (`Verified 2026-11-28`), tracks `Reported Failing` status, sort by **Highest Discount** or **Lowest/Highest Price**, CSV & JSON export |
-| **🔀 Shadowrocket Simulator** | Deterministic offline rewrite engine mirroring `g1-acq.js` precedence | `exact` > longest `prefix` > single-pass non-cascading, `WIZ_global_data` escaped JSON, `/plans` vs `batchexecute`, **1-Click Wi-Fi Sync & `g1-rules-sync.js`** |
+| **🔀 Shadowrocket Simulator** | Deterministic offline rewrite engine + bundled anti-takedown JS | `exact` > longest `prefix` > single-pass, `WIZ_global_data` escaped JSON, `/plans` vs `batchexecute`, **Local Offline (Bundled) & Zero-GitHub LAN Sync** |
 | **🧬 SKU Grammar & Taxonomy** | Strict regex, length boundary & 2026 codename drift analyzer | Enforces 160-char suffix & 178-char form limits, detects inverted `_ip_*` / `_eft` promo phases, decodes Play ISO-8601 periods (`P13W1D`, `P26W2D`) |
 | **💳 Play Billing Lifecycle** | Subscription replacement & proration calculator (`PBL 5.2.1` → `8.1+`) | All 6 official Google Play `ReplacementMode` behaviors + live Java/Kotlin `SubscriptionProductReplacementParams` code generator |
 | **🔬 Epistemic Diagnostics** | 3-Layer Truth Verifier + `g1-sku-report.json` parser & PII sanitizer | Recovers `WEB_OVERWROTE_IOS_HIT` from `debugLogs`, auto-redacts `offerToken`, `purchaseToken`, cookies, emails, and raw `snippet` fields |
@@ -89,8 +93,8 @@ Filter across **Platform** (`iOS StoreKit 2` vs `Android Play Billing`), **Valid
 
 ---
 
-### 3. iOS Shadowrocket Engine, Resolution Simulator & Custom Rules Auto-Sync
-Test **15 built-in presets** or import account-exact iOS SKUs from `g1-sku-report.json` (automatically excluding non-iOS/web identifiers and discarding raw snippets). Simulate escaped `WIZ_global_data` payloads against `/plans` and `batchexecute` passthrough rules, then export your custom rules dynamically via **immutable tag pins (`@v7.13.0`)**, **`g1-rules-sync.js`**, **3-File Sync Bundle**, or the built-in **on-demand LAN Wi-Fi Sync Server**.
+### 3. iOS Shadowrocket Engine, Resolution Simulator & Offline Anti-Takedown Bundle
+Test **15 built-in presets** or import account-exact iOS SKUs from `g1-sku-report.json` (automatically excluding non-iOS/web identifiers and discarding raw snippets). Simulate escaped `WIZ_global_data` payloads against `/plans` and `batchexecute` passthrough rules, then export your custom rules as a **Local Offline 6-File Bundle** (`g1-acq.js`, `g1-sku-report.js`, `g1-rules-sync.js`, `.sgmodule`, `mappings.json`, `README-OFFLINE-IOS.txt`) or serve everything over the **Zero-GitHub LAN Wi-Fi Sync Server** (with optional custom/legacy remote URLs preserved).
 
 ![Shadowrocket Simulator and Auto-Sync](./docs/screenshots/03-shadowrocket-simulator.png)
 
@@ -124,16 +128,17 @@ Paste or load local `.js`, `.sgmodule`, `.py`, or `requirements.txt` files to ru
 
 ---
 
-## 📲 Shadowrocket Custom Rules Auto-Sync
+## 📲 Shadowrocket Offline Bundle & Zero-GitHub Wi-Fi Sync
 
-Because upstream `g1-acq.js` loads active mapping rules from Shadowrocket's `$persistentStore` key `g1.sku.mappings.v1` rather than `.sgmodule` arguments, G-SKU Studio ships two transparent methods to push your custom rules directly into Shadowrocket on iOS:
+Because Shadowrocket modules execute local `.js` scripts and read active mapping rules from `$persistentStore` (`g1.sku.mappings.v1`), **G-SKU Studio v1.1.0** bundles hardened local copies of `g1-acq.js` and `g1-sku-report.js` directly inside the application (with `POST`-only CSRF checks, `maxlength=178`, and zero raw body snippet capture) so your iOS workflow stays **100% immune to upstream GitHub takedowns**:
 
-1. **Same-Wi-Fi 1-Click Sync (`Start Wi-Fi Sync`):**
-   - Click **Start Wi-Fi Sync** inside the **Shadowrocket Simulator** tab to launch an ephemeral, read-only local HTTP server on your LAN serving your live `.sgmodule`, `g1-rules-sync.js`, and `mappings.json` (`schemaVersion: 1`).
-   - Copy the generated Module URL into Shadowrocket → *Modules* → *Install from URL*.
-   - Visit `https://one.google.com/g1-sku-sync` on iOS (or reconnect VPN): the embedded `g1-rules-sync.js` hook imports your exact custom rules into `$persistentStore['g1.sku.mappings.v1']` and automatically redirects `302` to `/g1-sku-report` with all custom rules loaded.
-2. **Offline 3-File Sync Bundle (`Export Sync Bundle...`):**
-   - Exports `g1-acq-custom.sgmodule`, `g1-rules-sync.js`, and `g1-mappings.v1.json` together so you can inspect every line and transfer them via `iCloud Drive → Shadowrocket/Scripts`.
+1. **Same-Wi-Fi Zero-GitHub Sync (`Start Wi-Fi Sync`):**
+   - Click **Start Wi-Fi Sync** inside the **Shadowrocket Simulator** tab to launch an ephemeral, read-only local HTTP server on your LAN serving your live `.sgmodule`, `g1-acq.js`, `g1-sku-report.js`, `g1-rules-sync.js`, and `g1.sku.mappings.v1.json` (`schemaVersion: 1`) with **zero external GitHub URLs**.
+   - Copy the generated Module URL into Shadowrocket → *Modules* → *Install from URL* (Shadowrocket caches all scripts locally from your PC).
+   - Visit `https://one.google.com/g1-sku-sync` on iOS (or reconnect VPN): `g1-rules-sync.js` imports your custom rules into `$persistentStore['g1.sku.mappings.v1']` and automatically redirects `302` to `/g1-sku-report`.
+2. **Offline 6-File Bundle (`Export Offline Bundle (6 Files)...`):**
+   - Exports `g1-acq-custom.sgmodule`, `g1-acq.js`, `g1-sku-report.js`, `g1-rules-sync.js`, `g1.sku.mappings.v1.json`, and `README-OFFLINE-IOS.txt` together for direct offline placement into `Files → iCloud Drive / On My iPhone → Shadowrocket`.
+   - Optional custom remote base URLs and legacy pins remain selectable in the **Script Source** dropdown if you self-host scripts elsewhere.
 
 ---
 
